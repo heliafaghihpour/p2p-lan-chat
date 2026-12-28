@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+.venv/
+
+# Personal data created when the app runs
+peers.json
+chat_history.log
